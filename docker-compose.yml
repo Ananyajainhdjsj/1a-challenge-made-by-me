@@ -1,0 +1,34 @@
+version: '3.8'
+
+services:
+  pdf-extractor:
+    build: .
+    container_name: pdf-outline-extractor
+    volumes:
+      - ./input:/app/input
+      - ./output:/app/output
+    working_dir: /app
+    command: python pdf_outline_extractor.py --verbose
+    restart: unless-stopped
+
+  pdf-extractor-once:
+    build: .
+    container_name: pdf-outline-extractor-once
+    volumes:
+      - ./input:/app/input
+      - ./output:/app/output
+    working_dir: /app
+    command: python pdf_outline_extractor.py --verbose
+    profiles:
+      - once
+
+  pdf-extractor-test:
+    build: .
+    container_name: pdf-outline-extractor-test
+    volumes:
+      - ./input:/app/input
+      - ./output:/app/output
+    working_dir: /app
+    command: python test_pdf_extractor.py
+    profiles:
+      - test
