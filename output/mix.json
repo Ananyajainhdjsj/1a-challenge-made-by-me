@@ -1,0 +1,120 @@
+{
+  "title": "Multilingual PDF Heading Simulation",
+  "outline": [
+    {
+      "level": "H1",
+      "text": "Chapter 1: Introduction",
+      "page": 0
+    },
+    {
+      "level": "H1",
+      "text": "(Purpose)",
+      "page": 0
+    },
+    {
+      "level": "H1",
+      "text": "背景介绍",
+      "page": 0
+    },
+    {
+      "level": "H1",
+      "text": "(Background Introduction)",
+      "page": 0
+    },
+    {
+      "level": "H2",
+      "text": "本文件用于测试包含多种语言的PDF标题提取系统。",
+      "page": 0
+    },
+    {
+      "level": "H3",
+      "text": "ﺔﻣﺎﻋ",
+      "page": 0
+    },
+    {
+      "level": "H3",
+      "text": "ﺔﻣﺪﻘﻣ",
+      "page": 0
+    },
+    {
+      "level": "H3",
+      "text": "(General Introduction)",
+      "page": 0
+    },
+    {
+      "level": "H2",
+      "text": "تﺎﻔﻠﻣ ﻲﻓ ﻦﻳوﺎﻨﻌﻟا ﻞﻴﻠﺤﺗ رﺎﺒﺘﺧﻻ ﻢﺴﻘﻟا اﺬﻫ ماﺪﺨﺘﺳا ﻢﺘﻳ PDF تﺎﻐﻠﻟا ةدﺪﻌﺘﻣ.",
+      "page": 0
+    },
+    {
+      "level": "H3",
+      "text": "Section 1.1 - Non-selectable Heading (English)",
+      "page": 0
+    },
+    {
+      "level": "H3",
+      "text": "セクション",
+      "page": 0
+    },
+    {
+      "level": "H3",
+      "text": "2.1 -",
+      "page": 0
+    },
+    {
+      "level": "H3",
+      "text": "非選択テキスト",
+      "page": 0
+    },
+    {
+      "level": "H3",
+      "text": "(Japanese)",
+      "page": 0
+    },
+    {
+      "level": "H3",
+      "text": "第二节：不可选文本",
+      "page": 0
+    },
+    {
+      "level": "H3",
+      "text": "(Chinese Simplified)",
+      "page": 0
+    },
+    {
+      "level": "H2",
+      "text": "该段落为不可选中文文本，用于模拟扫描的PDF内容。",
+      "page": 0
+    },
+    {
+      "level": "H3",
+      "text": "ﺪﻳﺪﺤﺘﻠﻟ",
+      "page": 0
+    },
+    {
+      "level": "H3",
+      "text": "ﻞﺑﺎﻗ",
+      "page": 0
+    },
+    {
+      "level": "H3",
+      "text": "ﺮﻴﻏ",
+      "page": 0
+    },
+    {
+      "level": "H3",
+      "text": "ﻢﺴﻘﻟا",
+      "page": 0
+    },
+    {
+      "level": "H2",
+      "text": "ﺪﻨﺘﺴﻣ ةﺎﻛﺎﺤﻤﻟ ،هﺪﻳﺪﺤﺗ ﻦﻜﻤﻳ ﻻ ىﻮﺘﺤﻤﻟا اﺬﻫ PDF ًﺎﻴﺋﻮﺿ ﻪﺤﺴﻣ ﻢﺗ.",
+      "page": 0
+    },
+    {
+      "level": "H3",
+      "text": "Conclusion",
+      "page": 0
+    }
+  ]
+}

@@ -1,0 +1,765 @@
+{
+  "title": "A SMART HELMET FOR AIR QUALITY AND HAZARDOUS",
+  "outline": [
+    {
+      "level": "H2",
+      "text": "A SMART HELMET FOR AIR QUALITY AND HAZARDOUS",
+      "page": 0
+    },
+    {
+      "level": "H2",
+      "text": "EVENT DETECTION FOR THE MINING INDUSTRY",
+      "page": 0
+    },
+    {
+      "level": "H3",
+      "text": "Bachelor of Engineering Degree in",
+      "page": 0
+    },
+    {
+      "level": "H3",
+      "text": "Electrical and Electronics Engineering",
+      "page": 0
+    },
+    {
+      "level": "H3",
+      "text": "ANANTHA KUMAR S  (38140006)",
+      "page": 0
+    },
+    {
+      "level": "H3",
+      "text": "MANOJ KUMAR R  (38140026)",
+      "page": 0
+    },
+    {
+      "level": "H3",
+      "text": "DEPARTMENT OF ELECTRICAL AND ELECTRONICS",
+      "page": 0
+    },
+    {
+      "level": "H3",
+      "text": "ENGINEERING",
+      "page": 0
+    },
+    {
+      "level": "H3",
+      "text": "SCHOOL OF ELECTRICAL AND ELECTRONICS ENGINEERING",
+      "page": 0
+    },
+    {
+      "level": "H1",
+      "text": "SATHYABAMA",
+      "page": 0
+    },
+    {
+      "level": "H3",
+      "text": "INSTITUTE OF SCIENCE AND TECHNOLOGY",
+      "page": 0
+    },
+    {
+      "level": "H3",
+      "text": "(DEEMED TO BE UNIVERSITY)",
+      "page": 0
+    },
+    {
+      "level": "H2",
+      "text": "JEPPIAAR NAGAR, RAJIV GANDHI SALAI, CHENNAI - 600 119",
+      "page": 0
+    },
+    {
+      "level": "H3",
+      "text": "MAY – 2022",
+      "page": 0
+    },
+    {
+      "level": "H2",
+      "text": "DEPARTMENT OF ELECTRICAL AND ELECTRONICS   ENGINEERING",
+      "page": 1
+    },
+    {
+      "level": "H3",
+      "text": "BONAFIDE CERTIFICATE",
+      "page": 1
+    },
+    {
+      "level": "H3",
+      "text": "Internal Guide",
+      "page": 1
+    },
+    {
+      "level": "H3",
+      "text": "Internal Examiner  External Examiner",
+      "page": 1
+    },
+    {
+      "level": "H3",
+      "text": "DECLARATION",
+      "page": 2
+    },
+    {
+      "level": "H2",
+      "text": "ANANTHA KUMAR S (38140006)",
+      "page": 2
+    },
+    {
+      "level": "H2",
+      "text": "MANOJ KUMAR R (38140026)",
+      "page": 2
+    },
+    {
+      "level": "H2",
+      "text": "DATE:    SIGNATURE OF THE CANDIDATES",
+      "page": 2
+    },
+    {
+      "level": "H2",
+      "text": "PLACE: CHENNAI",
+      "page": 2
+    },
+    {
+      "level": "H3",
+      "text": "ACKNOWLEDGEMENT",
+      "page": 3
+    },
+    {
+      "level": "H3",
+      "text": "ABSTRACT",
+      "page": 4
+    },
+    {
+      "level": "H3",
+      "text": "TABLE OF CONTENTS",
+      "page": 5
+    },
+    {
+      "level": "H2",
+      "text": "CHAPTER NO TITLE  PAGE NO",
+      "page": 5
+    },
+    {
+      "level": "H2",
+      "text": "1 INTRODUCTION 1",
+      "page": 5
+    },
+    {
+      "level": "H2",
+      "text": "2 LITERATURE SURVEY 3",
+      "page": 5
+    },
+    {
+      "level": "H2",
+      "text": "3 EXISTING SYSTEM AND PROPOSED",
+      "page": 5
+    },
+    {
+      "level": "H2",
+      "text": "SYSTEMS",
+      "page": 5
+    },
+    {
+      "level": "H2",
+      "text": "3.1  EXISTING SYSTEM 9",
+      "page": 5
+    },
+    {
+      "level": "H2",
+      "text": "3.2  PROPOSED SYSTEM 10",
+      "page": 5
+    },
+    {
+      "level": "H2",
+      "text": "3.3  BLOCK DIAGRAM 11",
+      "page": 5
+    },
+    {
+      "level": "H2",
+      "text": "4 HARDWARE DESCRIPTION 12",
+      "page": 5
+    },
+    {
+      "level": "H2",
+      "text": "4.1  ARDUINO 12",
+      "page": 5
+    },
+    {
+      "level": "H2",
+      "text": "4.2  ATMEGA328 IC 14",
+      "page": 5
+    },
+    {
+      "level": "H2",
+      "text": "4.3  PIN DISCRIPTION 18",
+      "page": 5
+    },
+    {
+      "level": "H2",
+      "text": "4.4  ANALOG PORTS 20",
+      "page": 5
+    },
+    {
+      "level": "H2",
+      "text": "4.5  CRYSTAL OSCILLATOR 22",
+      "page": 5
+    },
+    {
+      "level": "H2",
+      "text": "4.6  BATTERY (9 VOLTS) 24",
+      "page": 5
+    },
+    {
+      "level": "H2",
+      "text": "4.7  NODE MCU ESP32 26",
+      "page": 5
+    },
+    {
+      "level": "H2",
+      "text": "4.8  GAS SENSOR (MQ2) 34",
+      "page": 5
+    },
+    {
+      "level": "H2",
+      "text": "4.9  IR SENSOR 36",
+      "page": 5
+    },
+    {
+      "level": "H2",
+      "text": "4.10  MEMS SENSOR 38",
+      "page": 5
+    },
+    {
+      "level": "H2",
+      "text": "5 SOFTWARE DETAILS 41",
+      "page": 5
+    },
+    {
+      "level": "H2",
+      "text": "5.1  ARDUINO IDE 41",
+      "page": 5
+    },
+    {
+      "level": "H2",
+      "text": "5.2  PROGRAMMING LANGUAGE 42",
+      "page": 5
+    },
+    {
+      "level": "H2",
+      "text": "CHAPTER NO TITLE  PAGE NO",
+      "page": 6
+    },
+    {
+      "level": "H2",
+      "text": "6 CONCLUSION AND FUTURESCOPE 45",
+      "page": 6
+    },
+    {
+      "level": "H2",
+      "text": "6.1  CONCLUSION 45",
+      "page": 6
+    },
+    {
+      "level": "H2",
+      "text": "6.2  FUTURESCOPE 45",
+      "page": 6
+    },
+    {
+      "level": "H2",
+      "text": "REFERENCES 46",
+      "page": 6
+    },
+    {
+      "level": "H3",
+      "text": "LIST OF FIGURES",
+      "page": 7
+    },
+    {
+      "level": "H2",
+      "text": "FIGURE NO TITLE  PAGE NO",
+      "page": 7
+    },
+    {
+      "level": "H3",
+      "text": "4.4 Pin Diagram 15",
+      "page": 7
+    },
+    {
+      "level": "H2",
+      "text": "4.10 NODE MCU ESP32 26",
+      "page": 7
+    },
+    {
+      "level": "H3",
+      "text": "4.11 Block Diagram 31",
+      "page": 7
+    },
+    {
+      "level": "H3",
+      "text": "4.12 Pin Layout 31",
+      "page": 7
+    },
+    {
+      "level": "H3",
+      "text": "4.16 Circuit Diagram 37",
+      "page": 7
+    },
+    {
+      "level": "H3",
+      "text": "4.17 Tilt Sensor 38",
+      "page": 7
+    },
+    {
+      "level": "H3",
+      "text": "4.19 Hardware 40",
+      "page": 7
+    },
+    {
+      "level": "H3",
+      "text": "LIST OF ABBREVIATIONS",
+      "page": 8
+    },
+    {
+      "level": "H3",
+      "text": "CHAPTER 1",
+      "page": 9
+    },
+    {
+      "level": "H3",
+      "text": "INTRODUCTION",
+      "page": 9
+    },
+    {
+      "level": "H3",
+      "text": "CHAPTER 2",
+      "page": 11
+    },
+    {
+      "level": "H3",
+      "text": "LITERATURE SURVEY",
+      "page": 11
+    },
+    {
+      "level": "H3",
+      "text": "Underground Mines Safety.",
+      "page": 11
+    },
+    {
+      "level": "H3",
+      "text": "G Pradeepkumar, S Sanjay Rahul, N Sudharsanaa, S Suvetha, Dineshkumar",
+      "page": 13
+    },
+    {
+      "level": "H2",
+      "text": "N. Balaji, B. Chandrakala (2020) An Intelligent Device for Hazardous Event",
+      "page": 13
+    },
+    {
+      "level": "H2",
+      "text": "C.J. Beher,Anuj,Kumar, G. Hancke (2018) A smart helmet for air quality and",
+      "page": 14
+    },
+    {
+      "level": "H2",
+      "text": "A. Dhanalakshmi (2015) A Smart Helmet For Improving Safety In Mining",
+      "page": 14
+    },
+    {
+      "level": "H3",
+      "text": "Rohith Revindran, Hansini Vijayaraghavan, Mei-Yuan Huang, Smart Helmets",
+      "page": 15
+    },
+    {
+      "level": "H2",
+      "text": "S.A. Ngubo, C.P. Kruger, G.P. Hancke and B.J. Silva, An Occupational Health",
+      "page": 15
+    },
+    {
+      "level": "H3",
+      "text": "CHAPTER 3",
+      "page": 17
+    },
+    {
+      "level": "H3",
+      "text": "EXISTING SYSTEM AND PLANNED SYSTEMS",
+      "page": 17
+    },
+    {
+      "level": "H2",
+      "text": "3.1  EXISTING SYSTEM",
+      "page": 17
+    },
+    {
+      "level": "H3",
+      "text": "Disadvantages",
+      "page": 18
+    },
+    {
+      "level": "H2",
+      "text": "3.2  PLANNED SYSTEM",
+      "page": 18
+    },
+    {
+      "level": "H2",
+      "text": "3.3  BLOCK DIAGRAM",
+      "page": 19
+    },
+    {
+      "level": "H3",
+      "text": "Transmitter",
+      "page": 19
+    },
+    {
+      "level": "H3",
+      "text": "Fig. 3.2: Circuit Block Diagram",
+      "page": 19
+    },
+    {
+      "level": "H2",
+      "text": "CONTROLLER",
+      "page": 19
+    },
+    {
+      "level": "H2",
+      "text": "GAS SENSOR",
+      "page": 19
+    },
+    {
+      "level": "H2",
+      "text": "MEMS SENSOR",
+      "page": 19
+    },
+    {
+      "level": "H2",
+      "text": "POWER SUPPLY",
+      "page": 19
+    },
+    {
+      "level": "H2",
+      "text": "NODE MCU",
+      "page": 19
+    },
+    {
+      "level": "H2",
+      "text": "IR SENSOR",
+      "page": 19
+    },
+    {
+      "level": "H2",
+      "text": "CLOUD SERVER",
+      "page": 19
+    },
+    {
+      "level": "H2",
+      "text": "BUZZER",
+      "page": 19
+    },
+    {
+      "level": "H2",
+      "text": "SERVER",
+      "page": 19
+    },
+    {
+      "level": "H3",
+      "text": "CHAPTER 4",
+      "page": 20
+    },
+    {
+      "level": "H3",
+      "text": "HARDWARE DESCRIPTION",
+      "page": 20
+    },
+    {
+      "level": "H2",
+      "text": "4.1  ARDUINO",
+      "page": 20
+    },
+    {
+      "level": "H2",
+      "text": " SRAM: 2KB",
+      "page": 22
+    },
+    {
+      "level": "H2",
+      "text": " EEPROM: 1KB",
+      "page": 22
+    },
+    {
+      "level": "H3",
+      "text": "Applications",
+      "page": 22
+    },
+    {
+      "level": "H2",
+      "text": "4.2  ATMEGA328 IC",
+      "page": 22
+    },
+    {
+      "level": "H3",
+      "text": "Fig. 4.4: Pin Diagram",
+      "page": 23
+    },
+    {
+      "level": "H3",
+      "text": " 131 Powerful Instructions",
+      "page": 23
+    },
+    {
+      "level": "H3",
+      "text": " Most Single Clock Cycle Execution",
+      "page": 23
+    },
+    {
+      "level": "H3",
+      "text": " Fully Static Operation",
+      "page": 23
+    },
+    {
+      "level": "H3",
+      "text": " True Read-While-Write Operation",
+      "page": 24
+    },
+    {
+      "level": "H3",
+      "text": " Peripheral Features",
+      "page": 24
+    },
+    {
+      "level": "H3",
+      "text": " Temperature Measurement",
+      "page": 24
+    },
+    {
+      "level": "H3",
+      "text": " Special Microcontroller Features",
+      "page": 25
+    },
+    {
+      "level": "H3",
+      "text": " Internal Calibrated Oscillator",
+      "page": 25
+    },
+    {
+      "level": "H3",
+      "text": " 23 Programmable I/O Lines",
+      "page": 26
+    },
+    {
+      "level": "H2",
+      "text": "QFN/MLF",
+      "page": 26
+    },
+    {
+      "level": "H3",
+      "text": " Operating Voltage: 1.8 - 5.5V",
+      "page": 26
+    },
+    {
+      "level": "H2",
+      "text": "@ 4.5 - 5.5V C",
+      "page": 26
+    },
+    {
+      "level": "H3",
+      "text": " Active Mode: 0.2Ma",
+      "page": 26
+    },
+    {
+      "level": "H2",
+      "text": "4.3  PIN DISCRIPTION",
+      "page": 26
+    },
+    {
+      "level": "H2",
+      "text": "PC6/RESET",
+      "page": 27
+    },
+    {
+      "level": "H2",
+      "text": "C. If the RSTDISBL Fuse is unprogrammed, PC6 is used as a Reset input. A low",
+      "page": 27
+    },
+    {
+      "level": "H2",
+      "text": "4.4  ANALOG PORTS",
+      "page": 28
+    },
+    {
+      "level": "H2",
+      "text": "4.5  CRYSTAL OSCILLATOR",
+      "page": 30
+    },
+    {
+      "level": "H2",
+      "text": "4.6  BATTERY (9 VOLTS)",
+      "page": 32
+    },
+    {
+      "level": "H2",
+      "text": "4.7  NODE MCU ESP32",
+      "page": 34
+    },
+    {
+      "level": "H2",
+      "text": "D0WDQ6-V3, ESP32-D0WD, ESP32-D0WDQ6, ESP32-D2WD, ESP32-S0WD,",
+      "page": 34
+    },
+    {
+      "level": "H3",
+      "text": " Ultra Low Power Solution",
+      "page": 35
+    },
+    {
+      "level": "H3",
+      "text": " Complete Integration Solution",
+      "page": 35
+    },
+    {
+      "level": "H3",
+      "text": "Wi Fi Key Features",
+      "page": 35
+    },
+    {
+      "level": "H2",
+      "text": " TX/RX A-MPDU, RX A-MSDU",
+      "page": 35
+    },
+    {
+      "level": "H3",
+      "text": " Defragmentation",
+      "page": 36
+    },
+    {
+      "level": "H2",
+      "text": "•  520 K SRAM",
+      "page": 37
+    },
+    {
+      "level": "H3",
+      "text": "Advanced Peripheral Interfaces",
+      "page": 38
+    },
+    {
+      "level": "H2",
+      "text": "•  4 × SPI",
+      "page": 38
+    },
+    {
+      "level": "H2",
+      "text": "•  2 × I²S",
+      "page": 38
+    },
+    {
+      "level": "H2",
+      "text": "•  2 × I²C",
+      "page": 38
+    },
+    {
+      "level": "H2",
+      "text": "•  IR (TX/RX)",
+      "page": 38
+    },
+    {
+      "level": "H3",
+      "text": "Fig. 4.11: Block Diagram",
+      "page": 39
+    },
+    {
+      "level": "H3",
+      "text": "Fig.4.12: Pin Layout",
+      "page": 40
+    },
+    {
+      "level": "H3",
+      "text": "Internal Memory",
+      "page": 41
+    },
+    {
+      "level": "H2",
+      "text": "4.8  GAS SENSOR (MQ2)",
+      "page": 42
+    },
+    {
+      "level": "H3",
+      "text": "Applications",
+      "page": 44
+    },
+    {
+      "level": "H2",
+      "text": "4.9  IR SENSOR",
+      "page": 44
+    },
+    {
+      "level": "H3",
+      "text": "Fig. 4.16: Circuit Diagram",
+      "page": 46
+    },
+    {
+      "level": "H3",
+      "text": "Application",
+      "page": 46
+    },
+    {
+      "level": "H3",
+      "text": " Radiation Thermometers",
+      "page": 46
+    },
+    {
+      "level": "H3",
+      "text": " Flame Monitor",
+      "page": 46
+    },
+    {
+      "level": "H3",
+      "text": " Moisture Analyzers",
+      "page": 46
+    },
+    {
+      "level": "H3",
+      "text": " Gas Analyzers",
+      "page": 46
+    },
+    {
+      "level": "H2",
+      "text": "4.10  MEMS SENSOR",
+      "page": 46
+    },
+    {
+      "level": "H3",
+      "text": "Fig. 4.17: Tilt Sensor",
+      "page": 47
+    },
+    {
+      "level": "H3",
+      "text": " Acceleration",
+      "page": 47
+    },
+    {
+      "level": "H3",
+      "text": " Vibration",
+      "page": 48
+    },
+    {
+      "level": "H3",
+      "text": " Collision",
+      "page": 48
+    },
+    {
+      "level": "H3",
+      "text": " Low Current Consumption: 400 Μa",
+      "page": 48
+    },
+    {
+      "level": "H3",
+      "text": " Low Voltage Operation: 2.2 V – 3.6 V",
+      "page": 48
+    },
+    {
+      "level": "H3",
+      "text": "Applications",
+      "page": 49
+    },
+    {
+      "level": "H3",
+      "text": "Fig. 4.19: Hardware",
+      "page": 49
+    }
+  ]
+}

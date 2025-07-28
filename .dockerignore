@@ -1,0 +1,28 @@
+# Ignore Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore local virtual environments
+.venv/
+env/
+venv/
+
+# Ignore version control & editor settings
+.git/
+.gitignore
+*.swp
+*.swo
+.vscode/
+
+# Ignore output, input files
+*.pdf
+*.jpg
+*.png
+*.jpeg
+input/
+output/
+
+# Ignore pip cache
+.cache/
