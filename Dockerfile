@@ -16,4 +16,4 @@ COPY . /app
 
 RUN pip install --no-cache-dir -r requirements.txt
 
-CMD ["python", "pdf_outline_extractor.py"]
+ENTRYPOINT ["python", "pdf_outline_extractor.py"]
