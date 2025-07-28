@@ -57,5 +57,12 @@ $ python validate_output.py
 Tech Stack
 
     jsonschema for validation
-(isko add kardiya hai mene in requiremnts.tx)
-<then usual running instructons>
+(isko add kardiya hai mene in requirements.tx)
+running instructions:(NEW)
+1.sudo docker build -t mysolutionname:lasthope .
+2.sudo docker run --rm -v $(pwd)/sample_dataset/pdfs:/app/input:ro -v $(pwd)/sample_dataset/outputs:/app/output --network none mysolutionname:lasthope
+(the outputs folder you are seeing is because docker ne wahan dala hai)
+1a locally:
+python pdf_outline_extractor.py --input sample_dataset/pdfs --output sample_dataset/output
+> Note: The `sudo` prefix may be required on personal systems, but is not necessary in Adobe's evaluation environment.
+
