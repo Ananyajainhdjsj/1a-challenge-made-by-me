@@ -5,8 +5,8 @@ services:
     build: .
     container_name: pdf-outline-extractor
     volumes:
-      - ./input:/app/input
-      - ./output:/app/output
+      - ./sample_dataset/pdfs:/app/input
+      - ./sample_dataset/output:/app/output
     working_dir: /app
     command: python pdf_outline_extractor.py --verbose
     restart: unless-stopped
@@ -15,8 +15,8 @@ services:
     build: .
     container_name: pdf-outline-extractor-once
     volumes:
-      - ./input:/app/input
-      - ./output:/app/output
+      - ./sample_dataset/pdfs:/app/input
+      - ./sample_dataset/output:/app/output
     working_dir: /app
     command: python pdf_outline_extractor.py --verbose
     profiles:
@@ -26,8 +26,8 @@ services:
     build: .
     container_name: pdf-outline-extractor-test
     volumes:
-      - ./input:/app/input
-      - ./output:/app/output
+      - ./sample_dataset/pdfs:/app/input
+      - ./sample_dataset/output:/app/output
     working_dir: /app
     command: python test_pdf_extractor.py
     profiles:

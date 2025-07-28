@@ -1,0 +1,75 @@
+{
+  "title": "Advanced AI Systems Documentation",
+  "outline": [
+    {
+      "level": "H1",
+      "text": "1. Introduction to Artificial Intelligence",
+      "page": 0
+    },
+    {
+      "level": "H2",
+      "text": "1.1. History of AI",
+      "page": 0
+    },
+    {
+      "level": "H3",
+      "text": "1.1.1. The Turing Test",
+      "page": 0
+    },
+    {
+      "level": "H3",
+      "text": "1.1.2. Early AI Programs",
+      "page": 0
+    },
+    {
+      "level": "H2",
+      "text": "1.2. AI in the Modern Era",
+      "page": 0
+    },
+    {
+      "level": "H1",
+      "text": "2. Core Disciplines in AI",
+      "page": 0
+    },
+    {
+      "level": "H2",
+      "text": "2.1. Machine Learning",
+      "page": 0
+    },
+    {
+      "level": "H3",
+      "text": "2.1.1. Supervised Learning",
+      "page": 0
+    },
+    {
+      "level": "H3",
+      "text": "2.1.2. Unsupervised Learning",
+      "page": 0
+    },
+    {
+      "level": "H2",
+      "text": "2.2. Natural Language Processing",
+      "page": 0
+    },
+    {
+      "level": "H1",
+      "text": "3. Challenges and Future Directions",
+      "page": 0
+    },
+    {
+      "level": "H2",
+      "text": "3.1. Bias and Fairness",
+      "page": 0
+    },
+    {
+      "level": "H2",
+      "text": "3.2. Explainability",
+      "page": 0
+    },
+    {
+      "level": "H3",
+      "text": "3.2.1. XAI Techniques",
+      "page": 0
+    }
+  ]
+}

@@ -187,7 +187,7 @@ def test_directories():
     """Test directory creation and access"""
     print("\n📁 Testing directory structure...")
     
-    test_dirs = ['/app/input', '/app/output']
+    test_dirs = ['sample_dataset/pdfs', 'sample_dataset/output']
     
     for dir_path in test_dirs:
         try:
