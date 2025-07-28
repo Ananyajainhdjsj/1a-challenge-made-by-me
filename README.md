@@ -18,15 +18,26 @@ Each output file must include:
 
 ## Project file structure
 ```
-Challenge_1a/
-├── sample_dataset/
-│   ├── outputs/         # JSON files provided as outputs.
-│   ├── pdfs/            # Input PDF files
-│   └── schema/          # Output schema definition
-│       └── output_schema.json
-├── Dockerfile           # Docker container configuration
-├── process_pdfs.py      # Sample processing script
-└── README.md           # This file
+adobe-1a
+├── .dockerignore
+├── Dockerfile
+├── README.md
+├── docker-compose.yml
+├── pdf_outline_extractor.py
+├── requirements.txt
+├── sample_dataset
+│   ├── output
+│   │   └── *.json
+│   ├── outputs
+│   │   └── *.json
+│   ├── pdfs
+│   │   └── *.pdf
+│   └── schema
+│       ├── output_schema.json
+│       └── output_schema_adobe.json
+├── test_pdf_extractor.py
+└── validate_output.py
+
 ```
 
 
