@@ -1,0 +1,90 @@
+{
+  "title": "Sample PDF for Testing - Heading Structure",
+  "outline": [
+    {
+      "level": "H2",
+      "text": "Sample PDF for Testing - Heading Structure",
+      "page": 0
+    },
+    {
+      "level": "H1",
+      "text": "Understanding Smart Cities",
+      "page": 0
+    },
+    {
+      "level": "H1",
+      "text": "# Introduction",
+      "page": 0
+    },
+    {
+      "level": "H2",
+      "text": "## What is a Smart City?",
+      "page": 0
+    },
+    {
+      "level": "H3",
+      "text": "### Technological Foundations",
+      "page": 0
+    },
+    {
+      "level": "H2",
+      "text": "## Key Components",
+      "page": 0
+    },
+    {
+      "level": "H2",
+      "text": "Sample PDF for Testing - Heading Structure",
+      "page": 1
+    },
+    {
+      "level": "H3",
+      "text": "### Infrastructure",
+      "page": 1
+    },
+    {
+      "level": "H2",
+      "text": "## Challenges Faced",
+      "page": 1
+    },
+    {
+      "level": "H3",
+      "text": "### Data Privacy",
+      "page": 1
+    },
+    {
+      "level": "H2",
+      "text": "Sample PDF for Testing - Heading Structure",
+      "page": 2
+    },
+    {
+      "level": "H3",
+      "text": "### Scalability Issues",
+      "page": 2
+    },
+    {
+      "level": "H1",
+      "text": "# Case Studies",
+      "page": 2
+    },
+    {
+      "level": "H2",
+      "text": "## Barcelona",
+      "page": 2
+    },
+    {
+      "level": "H2",
+      "text": "## Singapore",
+      "page": 2
+    },
+    {
+      "level": "H2",
+      "text": "Sample PDF for Testing - Heading Structure",
+      "page": 3
+    },
+    {
+      "level": "H1",
+      "text": "# Conclusion",
+      "page": 3
+    }
+  ]
+}

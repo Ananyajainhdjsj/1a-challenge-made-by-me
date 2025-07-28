@@ -246,10 +246,10 @@ class PDFOutlineExtractor:
 
 def main():
     parser = argparse.ArgumentParser(description='Extract structured outlines from PDF files')
-    parser.add_argument('--input', '-i', default='sample_dataset/pdfs',
-                        help='Input directory containing PDF files (default: sample_dataset/pdfs)')
-    parser.add_argument('--output', '-o', default='sample_dataset/output',
-                        help='Output directory for JSON files (default: sample_dataset/output)')
+    parser.add_argument('--input', '-i', default='/app/input',
+                        help='Input directory containing PDF files (default: /app/input)')
+    parser.add_argument('--output', '-o', default='/app/output',
+                        help='Output directory for JSON files (default: /app/output)')
     parser.add_argument('--max-pages', '-m', type=int, default=50,
                         help='Maximum number of pages to process per PDF (default: 50)')
     parser.add_argument('--file', '-f', help='Process a single PDF file')
