@@ -51,17 +51,18 @@ $ python validate_output.py
 ✅ htmlCode.json is valid.
 ✅ mix.json is valid.
 ✅ sample.json is valid.
+```
 
 🎉 All JSON output files are valid against the schema.
 
 Tech Stack
-
-    jsonschema for validation
-(isko add kardiya hai mene in requirements.tx)
+```
+jsonschema for validation
 running instructions:(NEW)
 1.sudo docker build -t mysolutionname:lasthope .
 2.sudo docker run --rm -v $(pwd)/sample_dataset/pdfs:/app/input:ro -v $(pwd)/sample_dataset/outputs:/app/output --network none mysolutionname:lasthope
-(the outputs folder you are seeing is because docker ne wahan dala hai)
+```
+
 1a locally:
 python pdf_outline_extractor.py --input sample_dataset/pdfs --output sample_dataset/output
 > Note: The `sudo` prefix may be required on personal systems, but is not necessary in Adobe's evaluation environment.
