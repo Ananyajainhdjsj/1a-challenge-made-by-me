@@ -1,0 +1,165 @@
+{
+  "title": "Bharatiya Antariksh Hackathon 2025 Idea Submission PPT",
+  "outline": [
+    {
+      "level": "H3",
+      "text": "Team Name: Sirius",
+      "page": 0
+    },
+    {
+      "level": "H3",
+      "text": "Problem Statement:",
+      "page": 0
+    },
+    {
+      "level": "H3",
+      "text": "Team Leader Name: Ananya Jain",
+      "page": 0
+    },
+    {
+      "level": "H2",
+      "text": "Team Members",
+      "page": 1
+    },
+    {
+      "level": "H3",
+      "text": "Team Leader",
+      "page": 1
+    },
+    {
+      "level": "H3",
+      "text": "Name: Ananya Jain",
+      "page": 1
+    },
+    {
+      "level": "H3",
+      "text": "Name:Ishani Agarwal",
+      "page": 1
+    },
+    {
+      "level": "H3",
+      "text": "Team Member-2",
+      "page": 1
+    },
+    {
+      "level": "H3",
+      "text": "Name:Praneeti Singh",
+      "page": 1
+    },
+    {
+      "level": "H2",
+      "text": "Brief about the Idea:",
+      "page": 2
+    },
+    {
+      "level": "H3",
+      "text": "Key Highlights:",
+      "page": 2
+    },
+    {
+      "level": "H1",
+      "text": "How is it different from",
+      "page": 3
+    },
+    {
+      "level": "H1",
+      "text": "existing solutions?",
+      "page": 3
+    },
+    {
+      "level": "H1",
+      "text": "How does it solve the",
+      "page": 3
+    },
+    {
+      "level": "H1",
+      "text": "problem?",
+      "page": 3
+    },
+    {
+      "level": "H2",
+      "text": "💡 Unique Selling",
+      "page": 3
+    },
+    {
+      "level": "H1",
+      "text": "Proposition (USP)*",
+      "page": 3
+    },
+    {
+      "level": "H2",
+      "text": "Features offered by the solution:",
+      "page": 4
+    },
+    {
+      "level": "H3",
+      "text": "•Real-time AQI from CPCB/Satellite sources.",
+      "page": 4
+    },
+    {
+      "level": "H3",
+      "text": "•Forecasts using weather and historical AQI",
+      "page": 4
+    },
+    {
+      "level": "H1",
+      "text": "•Pollution Source Mapping",
+      "page": 4
+    },
+    {
+      "level": "H3",
+      "text": "•Heatmaps, historical trends, and visualization of  pollution sources.",
+      "page": 4
+    },
+    {
+      "level": "H3",
+      "text": "•Health dashboard + push alerts via Firebase.",
+      "page": 4
+    },
+    {
+      "level": "H3",
+      "text": "•Developer & Institutional APIs",
+      "page": 4
+    },
+    {
+      "level": "H2",
+      "text": "Process flow diagram",
+      "page": 5
+    },
+    {
+      "level": "H2",
+      "text": "Wireframes",
+      "page": 6
+    },
+    {
+      "level": "H2",
+      "text": "Architecture diagram of the proposed solution",
+      "page": 7
+    },
+    {
+      "level": "H2",
+      "text": "Dataset & Key Findings:",
+      "page": 8
+    },
+    {
+      "level": "H2",
+      "text": ", CO, O",
+      "page": 8
+    },
+    {
+      "level": "H2",
+      "text": "Impacts and Outcomes:",
+      "page": 10
+    },
+    {
+      "level": "H2",
+      "text": "✅ Enables rural inclusion in air quality monitoring",
+      "page": 10
+    },
+    {
+      "level": "H2",
+      "text": "Future Scope:",
+      "page": 11
+    }
+  ]
+}
